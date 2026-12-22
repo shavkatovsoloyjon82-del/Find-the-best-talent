@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,li,ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+button{
+    cursor: pointer;
+}
+
+body{
+    font-family: "Livvic", sans-serif;
+}
+
+
+.container{
+    width: 100%;
+    max-width: 1110px;
+    margin-inline: auto;
+}
+.wrap{
+    background-color: #014e56;
+    padding-top: 73px;
+    padding-bottom: 250px;
+}
+.header__main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__manu{
+    display: flex;
+    align-items: center;
+    gap:80px;
+}
+nav{
+    display: flex;
+    gap:40px;
+}
+.header__logo{
+    width: 160px;
+    height: 40px;
+}
+.header__logo  img{
+    width: 100%;
+    height: 100%;
+
+}
+nav a{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    color: white;
+}
+.btn{
+    padding: 10px 32px;
+    border: 1px solid white;
+    background-color: transparent;
+    border-radius: 20px;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+    color: white;
+
+}
+.intro{
+    margin-top: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.title{
+    max-width: 530px;
+    font-size: 100px;
+    line-height: 100px;
+    color: white;
+}
+
+.title span{
+    color:#f67e7e;
+}
+.text{
+    max-width: 445px;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+    color: white;
+}
+.build{
+    background-color: #012f34;
+    color: white;
+    padding-block: 200px 140px;
+}
+.build__main{
+    display: flex;
+    justify-content: space-between;
+}
+.build__main h2{
+    max-width: 445px;
+    font-size: 48px;
+    line-height: 48px;
+    
+}
+
+.build__card{
+margin-bottom: 32px;
+}
+
+.build__card p{
+    max-width:445px;
+    margin-top:16px;
+    font-size: 15px;
+    line-height: 25px;
+    opacity: 80%;
+    font-weight: 600;
+}
+.build__card h3{
+    color:#f67e7e;
+    font-weight: 700;
+}
+.build__card h4{
+     color:#f67e7e;
+    font-weight: 700;
+
+}
+.build__card h5{
+     color:#f67e7e;
+    font-weight: 700;
+}
+footer{
+    background-color: #002529;
+    padding-block: 48px 108px;
+}
+
+.footer__main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.madia{
+    display: flex;
+      align-items: center;
+    gap: 16px;
+}
